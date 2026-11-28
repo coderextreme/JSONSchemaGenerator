@@ -759,8 +759,8 @@ def main() -> None:
     parser.add_argument(
         "-m", "--model",
         dest="model_file",
-        default="X3dUnifiedObjectModel-4.0.xml",
-        help="Path to X3DUOM XML file (default: X3dUnifiedObjectModel-4.0.xml)"
+        default="X3dUnifiedObjectModel-4.1.xml",
+        help="Path to X3DUOM XML file (default: X3dUnifiedObjectModel-4.1.xml)"
     )
     parser.add_argument(
         "--json",
